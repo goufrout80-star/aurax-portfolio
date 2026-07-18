@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vercel/
+.env*
+*.zip
+generated_images/
